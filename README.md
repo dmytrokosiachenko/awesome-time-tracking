@@ -2,13 +2,6 @@
 
 A curated list of time tracking applications, libraries, and tools.
 
-## 🔥 Acknowledgements
-
-This directory was built and is maintained using the [Ever Works](https://ever.works) Directory Builder platform.  
-The public-facing website is based on the open-source [Directory Website Template](https://github.com/ever-works/ever-works-website-template).
-
-> **3,305 items in 142 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [timetrack.ever.works](https://timetrack.ever.works).
-
 ## 📑 Categories
 
 - [Time Management Methodology](categories/time-management-methodology.md) (164)
